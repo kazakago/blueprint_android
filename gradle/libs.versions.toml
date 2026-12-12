@@ -36,7 +36,7 @@ androidx-startup = "androidx.startup:startup-runtime:1.2.0"
 # AndroidX Test JUnit
 androidx-test-junit = "androidx.test.ext:junit:1.2.1"
 # AndroidX Test Espresso
-androidx-test-espresso = "androidx.test.espresso:espresso-core:3.6.1"
+androidx-test-espresso = "androidx.test.espresso:espresso-core:3.7.0"
 # Coil
 coil-compose = "io.coil-kt:coil-compose:2.7.0"
 # SWR Compose
