@@ -23,7 +23,7 @@ jobs:
         run: ./gradlew app:bundleRelease
       - name: Sign
         id: sign
-        uses: mukeshsolanki/bundletool-action@v1.0.2
+        uses: mukeshsolanki/bundletool-action@v1.1.0
         with:
           aabFile: ./app/build/outputs/bundle/release/app-release.aab
           base64Keystore: ${{ secrets.SIGNING_KEY_BASE64 }}
